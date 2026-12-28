@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/PolyglotQuiz/PolyglotQuiz.csproj" />
+  <Project Path="tests/PolyglotQuiz.Tests/PolyglotQuiz.Tests.csproj" />
+  <Project Path="demo/PolyglotQuiz.Demo.csproj" />
+</Solution>
